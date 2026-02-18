@@ -4,6 +4,10 @@ description: Enable AI agents to write, optimize, and deploy LLM inference code 
 tags: [llm, inference, sglang, ai, python, serving]
 version: 1.0.0
 source: https://github.com/sgl-project/sglang
+upstream_version: "v0.5.8"
+last_updated: "2026-02-18"
+changelog: |
+  - Initial skill for SGLang LLM inference
 author: Skill Factory
 ---
 
